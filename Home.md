@@ -1,4 +1,4 @@
 Welcome to the MogileFS-Server wiki!
 
-* [documents](https://github.com/mogilefs/mogilefs-wiki/blob/wiki/README.md)
+* [documents](https://mogilefs.github.io/mogilefs-docs/)
 * [mailing ist](https://groups.google.com/forum/#!forum/mogile)
